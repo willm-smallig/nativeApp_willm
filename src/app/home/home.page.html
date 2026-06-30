@@ -14,14 +14,12 @@
     </ion-toolbar>
   </ion-header>
 
-<ion-content class="ion-padding">
 <ion-list>
 <ion-item routerLink="/portfolio">Portfolio</ion-item>
 <ion-item routerLink="/contacto">Contacto</ion-item>
 <ion-item routerLink="/nosotros">Nosotros</ion-item>
 </ion-list>
 
-<ion-content class="ion-padding">
 <ion-button (click)="obtenerUbicacion()">
 Obtener ubicación
 </ion-button>
@@ -35,12 +33,13 @@ Leer dato
 </ion-button>
 valor: {{ dato }}
 
-</ion-content>
+    <ion-button (click)="capturarFoto()">
+  Tomar foto
+  </ion-button>
+  <img [src]="foto" />
 </ion-content>
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
-  </div>
 
-</ion-content>
+
+
+

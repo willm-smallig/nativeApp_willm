@@ -1,0 +1,7 @@
+{
+  "name": "nativeApp_willm",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
